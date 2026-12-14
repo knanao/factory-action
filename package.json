@@ -64,9 +64,9 @@
     "@typescript-eslint/parser": "^8.74.0",
     "dependency-cruiser": "^18.9.0",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jscpd": "^5.4.3",
-    "knip": "^6.49.0",
+    "knip": "^6.53.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }
